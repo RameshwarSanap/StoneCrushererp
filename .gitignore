@@ -1,0 +1,51 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+staticfiles/
+media/
+private_uploads/
+*.sqlite3
+
+# Node / React / Vite
+node_modules/
+frontend/dist/
+frontend/coverage/
+playwright-report/
+test-results/
+npm-debug.log*
+
+# Backups & database dumps (NEVER commit)
+backups/
+*.sql
+*.sql.gz
+*.dump
+*.bak
+
+# Logs
+logs/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
